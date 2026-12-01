@@ -1,0 +1,36 @@
+body {
+    background-color: purple; 
+
+}
+
+
+
+
+nav {
+    background-color: lightblue;
+    padding: 10px;
+    text-align: center;
+    border: 2px solid black; 
+    border-radius: 10px;
+}
+p{
+    font-size: 18px;
+    line-height: 1.6;
+    color: white
+}
+h1{
+    font-size: 24px;
+    color: #f5e9e9;
+}
+label {
+    font-weight: bold;
+    font-size: 16px;
+    color: #fbf0f0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.card {
+    background-color: blue;
+    border:10px solid black;
+    
+
+}
